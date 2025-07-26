@@ -15,6 +15,7 @@
   gap: 80px;
   align-items: start;
   position: relative;
+  margin: auto 0;
 }
 
 .c-text-container {
@@ -177,18 +178,38 @@
   border-radius: 30px;
 }
 
+.logo-text-c {
+  position: absolute;
+  left: 35%;
+  top: 30%;
+  color: black;
+  font-size: 40px;
+  font-weight: 700;
+  z-index: 5;
+  transform: rotateZ(-6deg);
+}
+
+.logo-text-c span {
+  color: #8F9DA8;
+}
+
 @media (max-width: 1200px) {
   .contacts-main {
     flex-direction: column;
     justify-content: center;
     align-items: center;
     gap: 40px;
+    width: 100%;
+  }
+
+  .contacts-page {
+    padding-top: 50px;
     padding-bottom: 0;
   }
 
   .c-text-container {
-    width: 770px;
-    padding: 33px 28px;
+    width: 100%;
+    padding: 0;
   }
 
   .email {
@@ -218,11 +239,15 @@
     justify-content: center;
     align-items: center;
     gap: 40px;
-    padding-bottom: 0;
   }
 
   .fields-row {
     flex-direction: column;
+  }
+
+  .logo-text-c {
+    font-size: 25px;
+    left: 40%;
   }
 
   .email-label {
@@ -239,7 +264,7 @@
   .c-text-container {
     justify-content: start;
     align-items: start;
-    width: 480px;
+    width: 100%;
   }
 
   .c-text-container h1 {
@@ -319,7 +344,7 @@
   .c-text-container {
     justify-content: start;
     align-items: start;
-    width: 380px;
+    width: 100%;
   }
 
   .c-text-container h1 {
@@ -345,13 +370,18 @@
 
   .phone-container {
     width: 280px;
-    height: 450px;
+    height: 400px;
   }
 
   .phone-container img {
-    width: 400px;
-    top: -183px;
+    width: 350px;
+    top: -200px;
     left: -30px;
+  }
+
+  .logo-text-c {
+    font-size: 20px;
+    left: 28%;
   }
 
   .email {
