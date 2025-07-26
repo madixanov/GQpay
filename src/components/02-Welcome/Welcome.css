@@ -80,7 +80,7 @@
   width: 500px;
   position: absolute;
   top: 160px;
-  right: 83%;
+  right: 80%;
   z-index: 3;
   transform: rotateZ(-25deg);
 }
