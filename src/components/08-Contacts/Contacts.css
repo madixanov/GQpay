@@ -203,13 +203,25 @@
   }
 
   .contacts-page {
-    padding-top: 50px;
+    padding-top: 26px;
     padding-bottom: 0;
   }
 
   .c-text-container {
     width: 100%;
     padding: 0;
+  }
+
+  .c-text-container h1 {
+    width: 100%;
+  }
+
+  .sub-text {
+    width: 100%;
+  }
+
+  .sub-text-span {
+    width: 100%;
   }
 
   .email {
@@ -341,6 +353,10 @@
 }
 
 @media (max-width: 500px) {
+  .contacts-page {
+    padding-top: 30px;
+  }
+
   .c-text-container {
     justify-content: start;
     align-items: start;
