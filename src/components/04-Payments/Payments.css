@@ -96,11 +96,17 @@
   }
 
   .payment-container {
-    width: 380px;
+    width: 470px;
   }
 
   .payment-container img {
     width: 299px;
+  }
+}
+
+@media (max-width: 580px) {
+  .payment-container {
+    width: 370px;;
   }
 }
 
@@ -110,7 +116,7 @@
   }
 
   .payment-container {
-    width: 290px;;
+    width: 330px;;
   }
 
   .payment-container img {

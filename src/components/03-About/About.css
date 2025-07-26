@@ -79,6 +79,7 @@
   display: flex;
   justify-content: start;
   align-items: start;
+  gap: 5px;
   width: 100%;
   height: auto;
   flex-wrap: wrap;
@@ -368,8 +369,8 @@
 
 @media (max-width: 800px) {
   .about-main h1 {
-    font-size: 26px;
-    width: 300px;
+    font-size: 23px;
+    width: 100%;
     margin-bottom: 40px;
   }
 
@@ -380,10 +381,6 @@
   .offer-text {
     font-size: 16px;
     width: 250px;
-  }
-
-  .facts-row {
-    justify-content: space-between;
   }
 
   .progress {
@@ -515,9 +512,6 @@
     width: 250px;
   }
 
-  .facts-row {
-    justify-content: space-between;
-  }
 
   .progress {
     display: none;

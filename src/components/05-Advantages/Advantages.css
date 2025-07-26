@@ -387,7 +387,7 @@
   }
 
   .innovations {
-    width: 380px;
+    width: 480px;
     padding: 23px 17px;
     justify-content: start;
     padding-top: 64px;
@@ -409,7 +409,7 @@
   }
 
   .geography {
-    width: 380px;
+    width: 480px;
     padding: 23px 17px;
     justify-content: start;
     padding-top: 64px;
@@ -431,7 +431,7 @@
   }
 
   .safety {
-    width: 380px;
+    width: 480px;
     padding: 23px 17px;
     justify-content: start;
     padding-top: 64px;
@@ -453,7 +453,7 @@
   }
 
   .personal_work {
-    width: 380px;
+    width: 480px;
     padding: 23px 17px;
     justify-content: start;
     padding-top: 64px;
@@ -498,20 +498,38 @@
   }
 }
 
-@media (max-width: 450px) {
+@media (max-width: 580px) {
   .innovations {
-    width: 290px;
+    width: 380px;
   }
 
   .geography {
-    width: 290px;
+    width: 380px;
   }
 
   .safety {
-    width: 290px;
+    width: 380px;
   }
 
   .personal_work {
-    width: 290px;
+    width: 380px;
+  }
+}
+
+@media (max-width: 450px) {
+  .innovations {
+    width: 330px;
+  }
+
+  .geography {
+    width: 330px;
+  }
+
+  .safety {
+    width: 330px;
+  }
+
+  .personal_work {
+    width: 330px;
   }
 }

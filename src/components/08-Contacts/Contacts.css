@@ -185,6 +185,31 @@
     gap: 40px;
     padding-bottom: 0;
   }
+
+  .c-text-container {
+    width: 770px;
+    padding: 33px 28px;
+  }
+
+  .email {
+    width: 100%;
+  }
+
+  .submit-btn {
+    width: 100%;
+  }
+
+  .fields-row {
+    width: 100%;
+  }
+
+  .username, .username input {
+    width: 100%;
+  }
+
+  .name, .name input {
+    width: 100%;
+  }
 }
 
 @media (max-width: 800px) {
@@ -214,26 +239,27 @@
   .c-text-container {
     justify-content: start;
     align-items: start;
+    width: 480px;
   }
 
   .c-text-container h1 {
     font-size: 26px;
-    width: 255px;
+    width: 100%;
   }
 
   .sub-text {
     font-size: 14px;
-    width: 300px;
+    width: 100%;
   }
 
   .sub-text-span {
     font-size: 14px;
-    width: 300px;
+    width: 100%;
   }
 
   .rules {
     font-size: 14px;
-    width: 300px;
+    width: 100%;
   }
 
   .phone-container {
@@ -248,19 +274,19 @@
   }
 
   .email {
-    width: 380px;
+    width: 480px;
     font-size: 15px;
   }
 
   .submit-btn {
-    width: 380px;
+    width: 480px;
     height: 45px;
     padding: 0;
     font-size: 16px;
   }
 
   .username input {
-    width: 380px;
+    width: 480px;
     height: 45px;
     font-size: 15px;
   }
@@ -270,7 +296,7 @@
   }
 
   .name input {
-    width: 380px;
+    width: 480px;
     height: 45px;
     font-size: 15px;
   }
@@ -293,30 +319,32 @@
   .c-text-container {
     justify-content: center;
     align-items: center;
+    width: 280px;
   }
 
   .c-text-container h1 {
     font-size: 26px;
     width: 255px;
+    align-self: self-start;
   }
 
   .sub-text {
     font-size: 14px;
-    width: 300px;
+    width: 280px;
   }
 
   .sub-text-span {
     font-size: 14px;
-    width: 300px;
+    width: 280px;
   }
 
   .rules {
     font-size: 14px;
-    width: 300px;
+    width: 280px;
   }
 
   .phone-container {
-    width: 290px;
+    width: 280px;
     height: 450px;
   }
 
@@ -327,18 +355,18 @@
   }
 
   .email {
-    width: 290px;
+    width: 280px;
   }
 
   .submit-btn {
-    width: 290px;
+    width: 280px;
   }
 
   .username input {
-    width: 290px;
+    width: 280px;
   }
 
   .name input {
-    width: 290px;
+    width: 280px;
   }
 }

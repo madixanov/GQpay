@@ -248,9 +248,21 @@ header.scrolled .burger-menu span {
   }
 }
 
-@media (max-width: 450px) {
+@media (max-width: 400px) {
   .header {
-    padding-left: 25px;
-    padding-right: 40px;
+    width: 310px;
+  }
+}
+
+@media (max-width: 390px) {
+
+  .header {
+    width: 280px;
+    margin: 0;
+    justify-content: space-between;
+  }
+
+  .logo h1 {
+    font-size: 20px;
   }
 }

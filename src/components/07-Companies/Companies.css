@@ -315,7 +315,7 @@ li {
   }
 
   .digital-products {
-    width: 380px;
+    width: 480px;
     height: 550px;
   }
 
@@ -324,17 +324,17 @@ li {
   }
 
   .dating-sites {
-    width: 380px;
+    width: 480px;
     height: 320px;
   }
 
   .investing-projects {
-    width: 380px;
+    width: 480px;
     height: 350px;
   }
 
   .else {
-    width: 380px;
+    width: 480px;
     height: auto;
   }
 
@@ -345,35 +345,96 @@ li {
 
   .list-grid {
     flex-direction: column;
+    padding: 0;
+  }
+
+  .list-grid ul {
+    padding: 20px;
+  }
+}
+
+@media (max-width: 600px) {
+  .digital-products {
+    width: 480px;
+  }
+
+  .digital-products  img {
+    width: 330px;
+  }
+
+  .dating-sites {
+    width: 480px;
+  }
+
+  .investing-projects {
+    width: 480px;
+  }
+
+  .investing-projects p {
+    width: 480px;
+  }
+
+  .else {
+    width: 480px;
+  }
+}
+
+@media (max-width: 600px) {
+    .digital-products {
+    width: 380px;
+  }
+
+  .digital-products  img {
+    width: 250px;
+  }
+
+  .dating-sites {
+    width: 380px;
+  }
+
+  .investing-projects {
+    width: 380px;
+  }
+
+  .investing-projects p {
+    width: 380px;
+  }
+
+  .else {
+    width: 380px;
+  }
+
+  .else img {
+    width: 350px;
   }
 }
 
 @media (max-width: 450px) {
   .digital-products {
-    width: 290px;
+    width: 330px;
   }
 
   .digital-products  img {
-    width: 290px;
+    width: 250px;
   }
 
   .dating-sites {
-    width: 290px;
+    width: 330px;
   }
 
   .investing-projects {
-    width: 290px;
+    width: 330px;
   }
 
   .investing-projects p {
-    width: 290px;
+    width: 330px;
   }
 
   .else {
-    width: 290px;
+    width: 330px;
   }
 
   .else img {
-    width: 400px;
+    width: 350px;
   }
 }
