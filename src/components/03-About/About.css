@@ -14,7 +14,7 @@
 }
 
 .header-span {
-  color: #8F9DA8;
+  color: #DD867F;
 }
 
 .header-sub-text {
@@ -35,7 +35,7 @@
 .offer-text {
   font-size: 22px;
   font-weight: 500;
-  color: #8F9DA8;
+  color: rgba(0,0,0,0.5);
   width: 1100px;
   margin: 0;
 }
@@ -52,7 +52,7 @@
   height: 5px;
   margin-top: 5px;
   width: 80px;
-  background-color: #8F9DA8;
+  background-color: #DD867F;
 }
 
 .facts-container {
@@ -216,7 +216,7 @@
 
 .logo-text {
   position: absolute;
-  right: 20px;
+  right: 80px;
   top: 375px;
   color: black;
   font-size: 60px;
@@ -226,7 +226,7 @@
 }
 
 .logo-text span {
-  color: #8F9DA8;
+  color: #DD867F;
 }
 
 .laptop {
@@ -237,21 +237,26 @@
 }
 
 .dot-outter {
-  width: 20px;
-  height: 20px;
+  width: 25px;
+  height: 25px;
   display: flex;
   justify-content: center;
   align-items: center;
-  border: 1px solid #8F9DA8;  
+  border: 1px solid #E18C7E;  
   border-radius: 50%;
   display: none;
   margin-bottom: 10px;
 }
 
-.dot-outter img {
-  width: 70%;
-  height: 70%;
+.dot {
+  width: 15px;
+  height: 15px;
   object-fit: cover;
+  border-radius: 50%;
+  display: flex;
+  justify-self: center;
+  align-items: center;
+  background-color: #E18C7E;
 }
 
 @media (max-width: 1500px) {
@@ -263,9 +268,9 @@
   }
 
   .logo-text {
-    right: -10px;
+    right: 40px;
     font-size: 45px;
-    bottom: -100px;
+    bottom: -120px;
     top: unset;
   }
 }
@@ -356,8 +361,8 @@
   .logo-text {
     font-size: 30px;
     top: unset;
-    bottom: -170px;
-    right: 45px;
+    bottom: -160px;
+    right: 70px;
   }
 
   .laptop {
@@ -492,7 +497,7 @@
     font-size: 20px;
     top: unset;
     bottom: 0px;
-    right: 50px;
+    right: 70px;
   }
 }
 
@@ -622,6 +627,6 @@
     font-size: 20px;
     top: unset;
     bottom: 0px;
-    right: 60px;
+    right: 70px;
   }
 }

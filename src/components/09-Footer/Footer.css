@@ -1,5 +1,6 @@
 footer {
-  background-color: black;
+  background-color: transparent;
+  color: black;
 }
 
 .footer {
@@ -10,6 +11,7 @@ footer {
   gap: 100px;
   align-items: start;
   padding-bottom: 84px;
+  padding-top: 20px;
 }
 
 .footer p {
@@ -33,7 +35,7 @@ footer {
 .company-name {
   font-size: 20px;
   font-weight: 400;
-  color: #8F9DA8;
+  color: rgba(0,0,0,0.5);
 }
 
 .rules-container p {
@@ -61,7 +63,7 @@ footer {
 }
 
 .logo-f span {
-  color: #8F9DA8;
+  color: #DD867F;
 }
 
 .left-cont {
@@ -105,10 +107,10 @@ footer {
   height: 75px;
   border: none;
   border-radius: 15px;
-  color: white;
+  color: black;
   font-size: 24px;
   font-weight: 500;
-  background: linear-gradient(90deg, #000000, #8F9DA8);
+  background: linear-gradient(90deg, #F5A974, #E387AC);
   cursor: pointer;
 }
 
@@ -118,7 +120,9 @@ footer {
   align-self: end;
 }
 
-
+.tg-logo {
+  cursor: pointer;
+}
 
 @media (max-width: 1200px) {
   .footer {
@@ -182,6 +186,7 @@ footer {
 @media (max-width: 800px) {
   .footer {
     padding-bottom: 20px;
+    gap: 50px;
   }
   
   .logo-f2 {

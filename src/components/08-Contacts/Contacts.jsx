@@ -23,11 +23,11 @@ export default function Contacts() {
               </div>
               <div className="username" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="400">
                 <span>{t("page_seven.tg_name")}</span>
-                <input type="text" placeholder="@InfinityPay"/>
+                <input type="text" placeholder="@GQpay"/>
               </div>
             </div>
             <span className="email-label" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="500">{t("page_seven.email")}</span>
-            <input type="email" placeholder="infinitypay@gmail.com" className="email" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="500"/>
+            <input type="email" placeholder="gqpay@gmail.com" className="email" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="500"/>
             <button className="submit-btn" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="600">{t("page_seven.submit")}</button>
             <p className="rules" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="700">{t("page_seven.instructions_text")}</p>
           </div>

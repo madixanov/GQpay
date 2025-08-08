@@ -1,5 +1,6 @@
 import "./Footer.css"
 import { useTranslation } from "react-i18next";
+import tg from "../../assets/icons/tg.svg"
 
 export default function Footer() {
   const { t } = useTranslation();
@@ -40,6 +41,9 @@ export default function Footer() {
               <button>{t("submit_text")}</button>
               <p>{t("email")}</p>
             </div>
+          </div>
+          <div className="tg-logo">
+            <img src={tg} alt="telegram" />
           </div>
           <div className="rules-container">
             <p>{t("conditions")}</p>

@@ -38,9 +38,18 @@
 
 .container-header {
   width: 100%;
-  background: linear-gradient(90deg, #8F9DA8, #111619);
+  background-color: #DD867F;
   height: 52px;
   border-radius: 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.container-header p {
+  font-size: 20px;
+  font-weight: 700;
+  margin: 0;
 }
 
 @media (max-width: 1500px) {

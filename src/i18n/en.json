@@ -1,13 +1,13 @@
 {
   "page_one": {
-    "welcome_span": "WELCOME TO INFINITY-PAY",
+    "welcome_span": "WELCOME TO GQ-PAY",
     "welcome": "PRIVATE LIMITED COMPANY",
     "bridge": "Your bridge between business and the world of financial solutions",
     "small_desc": "We provide flexible and secure payment solutions that help your business scale without borders"
   },
   "page_two": {
     "header_span": "RELIABLE PARTNER",
-    "header_text1": "INFINITY-PAY IS A",
+    "header_text1": "GQPAY IS A",
     "header_text2": "FOR COMPANIES AND INDIVIDUALS LOOKING FOR FAST WAYS TO SEND AND RECEIVE PAYMENTS WORLDWIDE",
     "header_sub_text": "Providing confidence and security at every step of your financial journey",
     "offer_text": "We offer innovative payment solutions that open new opportunities for your business and personal finances. Our team of experts ensures your interests and transaction security are protected.",
@@ -18,7 +18,7 @@
     "countries_count_1": "countries",
     "countries_count_2": "we collaborate with",
     "projects_count": "projects",
-    "projects_count_2": "using the InfinityPay service",
+    "projects_count_2": "using the GQpay service",
     "years_1": "since",
     "years_2": "years",
     "years_3": "on the market"
@@ -33,7 +33,7 @@
     "africa": "Africa"
   },
   "page_four": {
-    "header_text": "INFINITY-PAY — A UNIVERSAL PAYMENT SERVICE",
+    "header_text": "GQPAY — A UNIVERSAL PAYMENT SERVICE",
     "header_sub_text": "A reliable and simple solution that meets all the needs of online business",
     "innovations": {
       "header_text": "BUSINESS-ADAPTED INNOVATIONS",
@@ -52,7 +52,8 @@
     },
     "personal_work": {
       "header_text": "PERSONALIZED APPROACH",
-      "sub_text": "Flexible solutions tailored to niches and business models",
+      "sub_text": "Flexible solutions tailored to",
+      "sub_text2": "niches and business models",
       "sub_text_span": "specifically"
     }
   },
@@ -131,8 +132,8 @@
     "submit": "Contact us",
     "instructions_text": "By clicking the button, you consent to the processing of personal data"
   },
-  "site_name": "Infinity",
-  "site_name_span": "Pay",
+  "site_name": "GQ",
+  "site_name_span": "pay",
   "date_from": "est. 2022",
   "sub_text": "Simple solutions to complex problems",
   "about": "About us",
@@ -143,8 +144,8 @@
   "ratings": "Reviews",
   "contacts": "Contacts",
   "submit_text": "Contact us",
-  "email": "info@infinitypay.com",
+  "email": "info@gqpay.com",
   "conditions": "TERMS & CONDITIONS",
-  "company_name": "InfinityPay, 2022",
+  "company_name": "GQpay, 2022",
   "rules": "Privacy Policy"
 }

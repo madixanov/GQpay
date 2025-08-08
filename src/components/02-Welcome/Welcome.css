@@ -41,7 +41,7 @@
 }
 
 .text-container h1 span {
-  color: #8F9DA8;
+  color: #DD867F;
 }
 
 .text-container h3 {
@@ -65,7 +65,7 @@
   font-weight: 500;
   padding: 23px 40px;
   border-radius: 15px;
-  background: linear-gradient(90deg, #E6E8E7, #8F9DA8);
+  background: linear-gradient(90deg, #F5A974, #E387AC);
   color: black;
 }
 
@@ -80,7 +80,7 @@
   width: 500px;
   position: absolute;
   top: 160px;
-  right: 80%;
+  right: 85%;
   z-index: 3;
   transform: rotateZ(-25deg);
 }
@@ -94,6 +94,11 @@
   transition: transform 0.5s ease;
 }
 
+@media (max-width: 2100px) {
+  .card-2 {
+    right: 78%;
+  }
+}
 
 @media (max-width: 1500px) {
   .welcome-page {

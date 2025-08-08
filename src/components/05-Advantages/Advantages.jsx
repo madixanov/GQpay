@@ -37,7 +37,7 @@ export default function Advantages() {
             </div>
             <div className="personal_work" data-aos="fade-up-left" data-aos-duration="1000" data-aos-delay="500">
               <h3>{t("page_four.personal_work.header_text")}</h3>
-              <p>{t("page_four.personal_work.sub_text")} <span>{t("page_four.personal_work.sub_text_span")}</span></p>
+              <p>{t("page_four.personal_work.sub_text")} <span>{t("page_four.personal_work.sub_text_span")}</span> {t("page_four.personal_work.sub_text2")}</p>
               <img src={objective} alt="objective" className="icon"/>
             </div>
           </div>

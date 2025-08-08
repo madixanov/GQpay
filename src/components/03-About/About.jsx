@@ -33,31 +33,31 @@ export default function About() {
           <div className="facts-row">
             <div className="schedule" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="200">
               <div className="dot-outter">
-                <img src={dot} alt="bullet" />
+                <div className="dot"></div>
               </div>
               <p className="schedule-text" >24/7 <br/> <span>{t("page_two.time_schedule")}</span></p>
             </div>
             <div className="experts" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="400">
               <div className="dot-outter">
-                <img src={dot} alt="bullet" />
+                <div className="dot"></div>
               </div>
               <p className="experts" >15+ <br/><span>{t("page_two.experts_count")}</span></p>
             </div>
             <div className="countries" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="600">
               <div className="dot-outter">
-                <img src={dot} alt="bullet" />
+                <div className="dot"></div>
               </div>
               <p className="countries" ><span><span>89</span> {t("page_two.countries_count_1")}<br />{t("page_two.countries_count_2")}</span></p>
             </div>
             <div className="projects" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="800">
               <div className="dot-outter">
-                <img src={dot} alt="bullet" />
+                <div className="dot"></div>
               </div>
               <p className="projects" ><span><span>&gt;100 </span>{t("page_two.projects_count")}<br/>{t("page_two.projects_count_2")}</span></p>
             </div>
             <div className="years" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="1000">
               <div className="dot-outter">
-                <img src={dot} alt="bullet" />
+                <div className="dot"></div>
               </div>
               <p className="years-text" ><span>{t("page_two.years_1")} <span>2022</span> {t("page_two.years_2")}<br /></span><span>{t("page_two.years_3")}</span></p>
             </div>

@@ -1,13 +1,13 @@
 {
   "page_one": {
-    "welcome_span": "WELCOME TO INFINITY-PAY",
+    "welcome_span": "WELCOME TO GQ-PAY",
     "welcome": "PRIVATE LIMITED COMPANY",
     "bridge": "Ваш мост между бизнесом и миром финансовых решений",
     "small_desc": "Мы предоставляем гибкие и безопасные платёжные решения, которые помогают вашему бизнесу масштабироваться без границ"
   },
   "page_two": {
     "header_span": "НАДЕЖНЫЙ ПАРТНЕР",
-    "header_text1": "INFINITY-PAY - ЭТО",
+    "header_text1": "GQPAY - ЭТО",
     "header_text2": "ДЛЯ КОМПАНИЙ И ЧАСТНЫХ КЛИЕНТОВ, ИЩУЩИХ БЫСТРЫЕ СПОСОБЫ ПРИЕМА И ОТПРАВКИ ПЛАТЕЖЕЙ ПО ВСЕМУ МИРУ",
     "header_sub_text": "Обеспечивая уверенность и безопасность на каждом этапе вашего финансового пути",
     "offer_text": "Мы предлагаем инновационные платежные решения, которые открывают новые возможности для вашего бизнеса и личных финансов. Команда экспертов позаботится о защите ваших интересов и безопасности транзакций. ",
@@ -18,7 +18,7 @@
     "countries_count_1": "стран",
     "countries_count_2": "с которыми сотрудничаем",
     "projects_count": "проектов",
-    "projects_count_2": "пользуются сервисом InfinityPay",
+    "projects_count_2": "пользуются сервисом GQpay",
     "years_1": "с",
     "years_2": "года",
     "years_3": "на рынке"
@@ -33,7 +33,7 @@
     "africa": "Африка"
   },
   "page_four": {
-    "header_text": "INFINITY-PAY - УНИВЕРСАЛЬНЫЙ ПЛАТЕЖНЫЙ СЕРВИС",
+    "header_text": "GQPAY - УНИВЕРСАЛЬНЫЙ ПЛАТЕЖНЫЙ СЕРВИС",
     "header_sub_text": "Надежное и простое решение, которое отвечает всем потребностям онлайн-бизнеса",
     "innovations": {
       "header_text": "ИННОВАЦИИ, АДАПТИРОВАННЫЕ ПОД БИЗНЕС",
@@ -52,7 +52,8 @@
     },
     "personal_work": {
       "header_text": "ПЕРСОНАЛЬНЫЙ ПОДХОД",
-      "sub_text": "Гибкие решения под ниши и бизнес-модели",
+      "sub_text": "Гибкие решения под",
+      "sub_text2": "ниши и бизнес-модели",
       "sub_text_span": "конкретные"
     }
   },
@@ -131,8 +132,8 @@
     "submit": "Связаться с нами",
     "instructions_text": "Нажимая на кнопку, вы даете согласие на обработку персональных данных"
   },
-  "site_name": "Infinity",
-  "site_name_span": "Pay",
+  "site_name": "GQ",
+  "site_name_span": "pay",
   "date_from": "с 2022 года",
   "sub_text": "Простые решения сложных задач",
   "about": "Кто мы",
@@ -143,8 +144,8 @@
   "ratings": "Отзывы",
   "contacts": "Контакты",
   "submit_text": "Свяжитесь с нами",
-  "email": "info@infinitypay.com",
+  "email": "info@gqpay.com",
   "conditions": "TERMS & CONDITIONS",
-  "company_name": "InfinityPay, 2022",
+  "company_name": "GQpay, 2022",
   "rules": "Политика конфиденциальности"
 }

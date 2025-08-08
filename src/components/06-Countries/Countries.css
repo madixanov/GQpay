@@ -33,7 +33,8 @@
 }
 
 .countries-text p span {
-  color: #8F9DA8;
+  color: #DD867F;
+  font-weight: 600;
 }
 
 .countries-scroll-container {
